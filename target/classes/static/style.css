@@ -1,0 +1,297 @@
+
+/* --------------------------------------------------
+   GLOBAL STYLES
+-------------------------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1e293b;
+}
+
+h2 {
+    font-weight: 700;
+    color: #172554;
+}
+
+h5 {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* --------------------------------------------------
+   SIDEBAR
+-------------------------------------------------- */
+
+.sidebar {
+    min-height: 100vh;
+    background-color: #172554;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.sidebar h4 {
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    color: #ffffff;
+    background-color: #2563eb;
+}
+
+/* --------------------------------------------------
+   MAIN CONTENT
+-------------------------------------------------- */
+
+.main-content {
+    min-height: 100vh;
+    padding: 30px !important;
+}
+
+section {
+    scroll-margin-top: 25px;
+}
+
+/* --------------------------------------------------
+   DASHBOARD STATISTICS CARDS
+-------------------------------------------------- */
+
+.stat-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.stat-card h6 {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.stat-card h2 {
+    font-size: 32px;
+    color: #2563eb;
+    margin: 0;
+}
+
+/* --------------------------------------------------
+   CONTENT CARDS
+-------------------------------------------------- */
+
+.content-card {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+/* --------------------------------------------------
+   TABLE
+-------------------------------------------------- */
+
+.table {
+    margin-bottom: 0;
+    white-space: nowrap;
+}
+
+.table thead th {
+    background-color: #eff6ff;
+    color: #1e3a8a;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 14px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+.table tbody td {
+    padding: 13px;
+    font-size: 14px;
+    color: #475569;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* --------------------------------------------------
+   BUTTONS
+-------------------------------------------------- */
+
+.btn {
+    border-radius: 7px;
+    font-weight: 600;
+    padding: 8px 15px;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.btn-warning {
+    color: #ffffff;
+    background-color: #d97706;
+    border-color: #d97706;
+}
+
+.btn-warning:hover {
+    color: #ffffff;
+    background-color: #b45309;
+}
+
+.btn-danger {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+/* --------------------------------------------------
+   FORMS
+-------------------------------------------------- */
+
+.form-control,
+.form-select {
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.form-label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* --------------------------------------------------
+   MODAL
+-------------------------------------------------- */
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: #eff6ff;
+    border-bottom: 1px solid #dbeafe;
+    padding: 18px 22px;
+}
+
+.modal-title {
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+.modal-body {
+    padding: 22px;
+}
+
+.modal-footer {
+    border-top: 1px solid #e2e8f0;
+    padding: 15px 0 0;
+}
+
+/* --------------------------------------------------
+   REPORTS
+-------------------------------------------------- */
+
+#reports .content-card h6 {
+    color: #1e3a8a;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+#reports .btn {
+    min-width: 95px;
+}
+
+/* --------------------------------------------------
+   RESPONSIVE DESIGN
+-------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .sidebar {
+        min-height: auto;
+        height: auto;
+        position: relative;
+        padding: 15px !important;
+    }
+
+    .sidebar .nav {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .sidebar .nav-link {
+        padding: 8px 12px;
+        margin-bottom: 0;
+    }
+
+    .main-content {
+        padding: 18px !important;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .stat-card h2 {
+        font-size: 27px;
+    }
+
+    .content-card {
+        padding: 15px;
+    }
+
+    #patientModal .modal-dialog {
+        margin: 10px;
+    }
+}

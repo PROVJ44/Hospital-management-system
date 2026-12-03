@@ -196,6 +196,7 @@ http://localhost:8080/
 **Vinyas Jain**
 
 GitHub: [@PROVJ44](https://github.com/PROVJ44)
+Deployment link: (https://hospital-management-system-1-21vh.onrender.com/)
 
 ---
 
